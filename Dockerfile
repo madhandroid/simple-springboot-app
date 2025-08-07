@@ -1,5 +1,5 @@
 # Use OpenJDK 21 as base image
-FROM openjdk:21-jre-slim
+FROM openjdk:21-slim
 
 # Set metadata
 LABEL maintainer="madhandroid"
